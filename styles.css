@@ -26,6 +26,19 @@
   }
 }
 
+/* always-dark pages: set on <html>, must stay after the light-mode block */
+.theme-dark {
+  --bg: #161818;
+  --bg-elev: #1c1f1d;
+  --fg: #edeeea;
+  --muted: #8f938c;
+  --accent: #8fb299;
+  --accent-strong: #b1cdb8;
+  --border: rgba(160, 168, 158, 0.16);
+  --border-strong: rgba(160, 168, 158, 0.30);
+  --tint: rgba(143, 178, 153, 0.09);
+}
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 html, body {
